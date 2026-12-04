@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 Format: Keep a Changelog 1.1.0. Versioning: SemVer.
 
 ## [Unreleased]
+### Changed
+- Footer opening hours identical on all pages: "Akutsprechstunde" instead of "Offene Sprechstunde", one line per consultation hour with days and time; start page text and social previews use "Akutsprechstunde" as well
 
 ## 2026-11-22 (deployed)
 ### Changed
