@@ -1,6 +1,6 @@
 # STATUS: weidenbornpraxis
 
-Stand: 2026-11-22 · Branch: main · Zustand: pausiert
+Stand: 2026-12-04 · Branch: main · Zustand: pausiert
 
 ## Next
 - [ ] Postfach-Passwort `info@weidenbornpraxis.de` bei IONOS ändern und das neue in `/weidenbornpraxis.env` eintragen (Webspace-Explorer, Hauptverzeichnis `/`, nicht `htdocs`), danach Testnachricht über `https://weidenbornpraxis.de/kontakt.html`.
@@ -18,6 +18,7 @@ Stand: 2026-11-22 · Branch: main · Zustand: pausiert
 - Rechenaufgabe des Kontaktformulars kommt vom Server (PHP-Session), nicht aus dem Browser.
 
 ## Zuletzt erledigt
+- 2026-12-04: "Offene Sprechstunde" überall durch "Akutsprechstunde" ersetzt, Footer-Öffnungszeiten auf allen 19 Seiten vereinheitlicht. Footer steht in jeder HTML-Datei einzeln: bei Änderungen alle Seiten anpassen.
 - 2026-11-22: #47 Öffnungszeiten als Karte im Stil der Weihnachtsbox (gemeinsame `info-card`-Komponente in `style.css`), deployt.
 - 2026-11-22: Live-Audit; eindeutige Titel und Beschreibungen, Titel-Trenner ` | `, Security-Header (HSTS, nosniff, Referrer-Policy, X-Frame-Options, Permissions-Policy), Platzhalterbilder für fehlende Unterseiten-Fotos, JSON-LD `sameAs` auf Google-Profil (`maps?cid=13482401652624286717`) und Koordinaten auf den Google-Pin.
 - 2026-11-21: #44 SEO deployt (eine h1 pro Seite, 301 auf https ohne www ohne Schleife hinter dem CDN, gzip, Cache-Header, Bilder 9,1 auf 3,8 MB, Startseite 2,6 MB, eigene 404-Seite). Telefonnummer im JSON-LD korrigiert.
